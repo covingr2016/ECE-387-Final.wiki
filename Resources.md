@@ -1,4 +1,4 @@
-LCD Tech Sheet: https://cdn-shop.adafruit.com/product-files/181/p181.pdf (April 18)
-Wiring LCD: https://learn.adafruit.com/character-lcds/wiring-a-character-lcd (April 18)
-Pushbutton wiring: https://www.arduino.cc/en/Tutorial/Button (April 18)
-Servo code: https://www.arduino.cc/en/Tutorial/Sweep (April 19)
+LCD Tech Sheet: https://cdn-shop.adafruit.com/product-files/181/p181.pdf (April 18)  
+Wiring LCD: https://learn.adafruit.com/character-lcds/wiring-a-character-lcd (April 18)  
+Pushbutton wiring: https://www.arduino.cc/en/Tutorial/Button (April 18)  
+Servo code: https://www.arduino.cc/en/Tutorial/Sweep (April 19)  
