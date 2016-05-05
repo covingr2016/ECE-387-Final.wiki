@@ -3,3 +3,4 @@ Wiring LCD: https://learn.adafruit.com/character-lcds/wiring-a-character-lcd (Ap
 Pushbutton wiring: https://www.arduino.cc/en/Tutorial/Button (April 18)  
 Servo code: https://www.arduino.cc/en/Tutorial/Sweep (April 19)  
 Motor Setup: http://www.instructables.com/id/Automatically-water-your-small-indoor-plant-using-/?ALLSTEPS  
+Master/slave Arduino : https://www.arduino.cc/en/Tutorial/MasterWriter  
