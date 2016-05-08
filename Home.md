@@ -9,3 +9,9 @@ This is the initial concept that I designed in CAD. The final product looked ver
 The wiring for this project almost used all of the pins on my Arduino UNO. 
 
 ![](https://github.com/covingr2016/ECE-387-Final/blob/master/Wiring.JPG)
+
+The temperature sensor only used 1 pin,  
+Each motor used 1 pin,  
+Each push button used 1 pin,  
+The LCD used 6 pins,  
+I used the 5V for the majority of electronics and the Vin for the motors.
