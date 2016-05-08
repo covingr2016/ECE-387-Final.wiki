@@ -2,6 +2,5 @@ Here is the demo for the temperature regulator. The video is a little choppy due
 
 ---
 
-Enjoy
+[Enjoy](https://www.youtube.com/watch?v=cOrdWpOEZlQ)
 
-(insert link here)
