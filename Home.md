@@ -15,3 +15,6 @@ Each motor used 1 pin,
 Each push button used 1 pin,  
 The LCD used 6 pins,  
 I used the 5V for the majority of electronics and the Vin for the motors.
+
+---
+The base was created by designing a model in CAD and then using the CNC mill in the shop to machine it out so the tanks fit very precisely.
