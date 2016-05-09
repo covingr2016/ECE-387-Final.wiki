@@ -19,6 +19,9 @@ I used the 5V for the majority of electronics and the Vin for the motors.
 
 ---
 ##Machining  
-The base was created by designing a model in CAD and then using the CNC mill in the shop to machine it out so the tanks fit very precisely. 
+The base was created by designing a model in CAD and then using the CNC mill in the shop to machine it out so the tanks fit very precisely.
+
+![](https://github.com/covingr2016/ECE-387-Final/blob/master/Base.JPG)
+ 
 
 The most challenging part of the project was the code; more specifically, making sure that all of the components worked consistently and with the structure that I had laid out.
